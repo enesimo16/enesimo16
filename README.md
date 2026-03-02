@@ -1,62 +1,157 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=F7F7F7&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Enes+Yel+👋;Software+Engineer;DOTNET+Backend+Developer;Clean+Architecture+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Enes+Yel+👋;AI-Powered+Backend+Engineer;Machine+Learning+%26+Data+Science;AI+Automation+%7C+MLOps+%7C+LLM+Systems" />
 </div>
 
 <div align="center">
-  <h3>Building scalable, robust, and intelligent backend systems with .NET 8</h3>
+  <h3>
+    I build production-grade AI systems, automation pipelines, and scalable backend architectures.
+  </h3>
 </div>
 
----
 
-### 👨‍💻 About Me
 
-I am a passionate **Software Engineering Student** focused on building enterprise-level backend systems. My expertise lies in **Clean Architecture**, **ASP.NET Core**, and creating modular, maintainable codebases. I love bridging the gap between complex architectural patterns and real-world applications.
+<br>
 
-- 🔭 I’m currently working on **[MelesAI](https://github.com/enesimo16/MelesAI)** (AI-Integrated Chat Platform).
-- 🌱 I’m currently learning **Microservices & Cloud Native Architectures**.
-- 💼 I’m open to **Internship opportunities** in Backend Development.
-- ⚡ **Fun fact:** I treat my GitHub profile cleaner than my room.
+## Who is Enes? 
+<br>
 
----
+I'm an AI-Powered Backend Developer & Automation Expert based in Turkey 🇹🇷. I specialize in building intelligent systems that bridge the gap between complex data and autonomous solutions.
 
-### 🛠️ Tech Stack & Tools
+<br>
 
-<div align="center">
+```csharp
+var developer = new
+{
+    Name = "Enes",
+    School = "Sakarya University",
+    Role = "AI-Powered Backend Developer",
+    Interests = new[]
+    {
+        "Machine Learning",
+        "AI Agents",
+        "Automation",
+        "Clean Architecture"
+    },
+    CurrentFocus = new[]
+    {
+        "AI Automation",
+        "MLOps",
+        "LLM Fine-tuning",
+        "n8n"
+    }
+};
+```
 
-| Backend Core | Databases & ORM | Architecture & Principles | Tools & DevOps |
-| :---: | :---: | :---: | :---: |
-| ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) <br> ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white) <br> ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=.net&logoColor=white) | ![Clean Arch](https://img.shields.io/badge/Clean%20Arch-000000?style=for-the-badge&logo=codereview&logoColor=white) <br> ![SOLID](https://img.shields.io/badge/SOLID-Principles-blue?style=for-the-badge) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) <br> ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
+<br>
 
-</div>
+## Portfolio - Enes Yel
 
----
+<br><br>
 
-### 📈 GitHub Stats
+<p align="center">
+  <b> AI-Powered Backend Developer | Machine Learning | Automation </b>
+</p>
 
-<div align="center">
-  <br>
-  <a href="https://github.com/enesimo16">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=enesimo16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&include_all_commits=true&count_private=true" />
+<br><br>
+
+<p align="center">
+  <a href="https://enesimo16.github.io/Vanilla-JS-SPA-Portfolio/" target="_blank">
+    <img src="https://api.microlink.io/?url=https://enesimo16.github.io/Vanilla-JS-SPA-Portfolio/&screenshot=true&meta=false&embed=screenshot.url"
+         width="900" />
   </a>
-  <a href="https://github.com/enesimo16">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=enesimo16&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
+</p>
+
+<p align="center">
+  <a href="https://enesimo16.github.io/Vanilla-JS-SPA-Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit-Portfolio-000?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-</div>
+</p>
 
----
+<br>
 
-### 🏆 Highlighted Projects
+## Connect With Me
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[MelesAI](https://github.com/enesimo16/MelesAI)** | 🧠 An intelligent multi-conversation platform featuring real-time streaming, dynamic context management, and provider-agnostic AI integration. | `.NET 8`, `Clean Arch`, `React Native`, `OpenAI API` |
-| **[DotNet-Architecture-Patterns](https://github.com/enesimo16/DotNet-Architecture-Patterns)** | 🏗️ A comprehensive reference repository demonstrating the evolution from Monolithic to Enterprise-Grade Clean Architecture. | `C#`, `N-Layer`, `SOLID`, `Design Patterns` |
-| **[ENVENT](https://github.com/enesimo16/ENVENT)** | 📅 Event management API system demonstrating real-world CRUD and auth scenarios. | `ASP.NET Core Web API`, `SQL Server` |
-
----
+<br>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/enes-yel-linkin-varsa-buraya-yaz" target="_blank">
-    <img src="https://img.shields.io/badge/Connect_on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+
+<a href="https://www.linkedin.com/in/enes-yel-44a1ab297" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00F7FF" />
+</a>
+
+<a href="https://instagram.com/0enesy" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=00F7FF" />
+</a>
+
+<a href="KAGGLE_LINK_HERE" target="_blank">
+  <img src="https://img.shields.io/badge/Kaggle-0A0A0A?style=for-the-badge&logo=kaggle&logoColor=00F7FF" />
+</a>
+
+<a href="HUGGINGFACE_LINK_HERE" target="_blank">
+  <img src="https://img.shields.io/badge/HuggingFace-0A0A0A?style=for-the-badge&logo=huggingface&logoColor=00F7FF" />
+</a>
+
+<a href="MEDIUM_LINK_HERE" target="_blank">
+  <img src="https://img.shields.io/badge/Medium-0A0A0A?style=for-the-badge&logo=medium&logoColor=00F7FF" />
+</a>
+
+</div>
+
+<br>
+
+## Competencies
+
+<br><br>
+
+<div align="center">
+  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon"width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="50" height="50" />
+ <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50" height="50" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/prettier-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
+  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="icon" width="50" height="50" />
+</div>
+
+<br><br>
+```csharp
+public class EnesDevStack : IBackendSpecialist
+{
+    public string[] Backend  => new[] { ".py", ".js", ".ts", ".csharp" };
+    public string[] Frontend => new[] { ".tsx", ".jsx", ".css" };
+    public string[] AI_Tools => new[] { "Ollama", "n8n", "Scikit-learn", "PyTorch" };
+    public string[] Database => new[] { "PostgreSQL", "Supabase", "Redis" };
+    public string[] DevOps   => new[] { "Docker", "Git", "Linux", "VS Code" };
+
+    public string CurrentGoal => "Optimizing AI-Powered Workflows";
+}
+```
+<br>
+<br>
+
+## GitHub Analytics
+
+<div align="center">
+
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=enesimo16&theme=aura_dark" />
+
+  <br><br>
+
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=enesimo16&theme=aura_dark" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=enesimo16&theme=radical" />
+
+  <br><br>
+
+  <img src="https://komarev.com/ghpvc/?username=enesimo16&color=00F7FF" />
+
 </div>
