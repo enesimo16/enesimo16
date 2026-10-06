@@ -40,6 +40,17 @@ var developer = new
         "n8n"
     }
 };
+
+public class EnesDevStack : IBackendSpecialist
+{
+    public string[] Backend  => new[] { ".py", ".js", ".ts", ".csharp" };
+    public string[] Frontend => new[] { ".tsx", ".jsx", ".css" };
+    public string[] AI_Tools => new[] { "Ollama", "n8n", "Scikit-learn", "PyTorch" };
+    public string[] Database => new[] { "PostgreSQL", "Supabase", "Redis" };
+    public string[] DevOps   => new[] { "Docker", "Git", "Linux", "VS Code" };
+
+    public string CurrentGoal => "Optimizing AI-Powered Workflows";
+}
 ```
 
 <br>
@@ -124,19 +135,7 @@ var developer = new
 </div>
 
 <br><br>
-```csharp
-public class EnesDevStack : IBackendSpecialist
-{
-    public string[] Backend  => new[] { ".py", ".js", ".ts", ".csharp" };
-    public string[] Frontend => new[] { ".tsx", ".jsx", ".css" };
-    public string[] AI_Tools => new[] { "Ollama", "n8n", "Scikit-learn", "PyTorch" };
-    public string[] Database => new[] { "PostgreSQL", "Supabase", "Redis" };
-    public string[] DevOps   => new[] { "Docker", "Git", "Linux", "VS Code" };
 
-    public string CurrentGoal => "Optimizing AI-Powered Workflows";
-}
-```
-<br>
 <br>
 
 ## GitHub Analytics
