@@ -152,12 +152,13 @@ public class EnesDevStack : IBackendSpecialist
 </p>
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="50" height="50" alt="C#">
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" height="50" alt="Python">
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="50" height="50" alt="TypeScript">
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" height="50" alt="JavaScript">
-  <img src="https://techstack-generator.vercel.app/nodejs-icon.svg" width="50" height="50" alt="Node.js">
-  <img src="https://techstack-generator.vercel.app/expressjs-icon.svg" width="50" height="50" alt="Express.js">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+     width="48" height="48" alt="C#">
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python">
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" width="48" height="48" alt="TypeScript">
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="48" height="48" alt="JavaScript">
+  <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="48" height="48" alt="Node.js">
+  <img src="https://cdn.simpleicons.org/express/000000" width="48" height="48" alt="Express.js">
 </p>
 
 <p align="center">
@@ -165,10 +166,10 @@ public class EnesDevStack : IBackendSpecialist
 </p>
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50" alt="React">
-  <img src="https://techstack-generator.vercel.app/nextjs-icon.svg" width="50" height="50" alt="Next.js">
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50" alt="React Native">
-  <img src="https://cdn.simpleicons.org/expo/000020" width="50" height="50" alt="Expo">
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="48" height="48" alt="React">
+  <img src="https://cdn.simpleicons.org/react/087EA4" width="48" height="48" alt="React Native">
+  <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="48" height="48" alt="Next.js">
+  <img src="https://cdn.simpleicons.org/expo/000020" width="48" height="48" alt="Expo">
 </p>
 
 <p align="center">
@@ -176,10 +177,11 @@ public class EnesDevStack : IBackendSpecialist
 </p>
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/postgresql-icon.svg" width="50" height="50" alt="PostgreSQL">
-  <img src="https://cdn.simpleicons.org/oracle/F80000" width="50" height="50" alt="Oracle">
-  <img src="https://cdn.simpleicons.org/qdrant/DC244C" width="50" height="50" alt="Qdrant">
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="50" height="50" alt="pgvector">
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="PostgreSQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"
+     width="48" height="48" alt="Oracle">
+  <img src="https://cdn.simpleicons.org/qdrant/DC244C" width="48" height="48" alt="Qdrant">
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="48" height="48" alt="pgvector">
 </p>
 
 <p align="center">
@@ -187,22 +189,10 @@ public class EnesDevStack : IBackendSpecialist
 </p>
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50" height="50" alt="Docker">
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" width="50" height="50" alt="GitHub">
-  <img src="https://cdn.simpleicons.org/linux/FCC624" width="50" height="50" alt="Linux">
-  <img src="https://cdn.simpleicons.org/plesk/52BBE6" width="50" height="50" alt="Plesk">
-</p>
-
----
-
-<p align="center">
-  <i>Building digital products, intelligent systems, and useful experiences.</i>
-</p>
-
-<p align="center">
-  <a href="https://enesimo16.github.io/Enes-Yel-Portfolio/">Portfolio</a>
-  ·
-  <a href="https://github.com/enesimo16">GitHub</a>
+  <img src="https://cdn.simpleicons.org/docker/2496ED" width="48" height="48" alt="Docker">
+  <img src="https://cdn.simpleicons.org/github/181717" width="48" height="48" alt="GitHub">
+  <img src="https://cdn.simpleicons.org/linux/FCC624" width="48" height="48" alt="Linux">
+  <img src="https://cdn.simpleicons.org/plesk/52BBE6" width="48" height="48" alt="Plesk">
 </p>
 
 ## GitHub Analytics
