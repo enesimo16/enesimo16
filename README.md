@@ -53,96 +53,163 @@ public class EnesDevStack : IBackendSpecialist
 }
 ```
 
-<br>
 
-## Portfolio - Enes Yel
-
-<br><br>
+## Featured Projects
 
 <p align="center">
-  <b> AI-Powered Backend Developer | Machine Learning | Automation </b>
+  Selected projects, platforms, and digital products I've worked on.
 </p>
 
-<br><br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://dashboard.cappafe.com">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://dashboard.cappafe.com" width="100%" alt="Cappafe Dashboard Preview">
+      </a>
+      <h3>Cappafe Dashboard</h3>
+      Business dashboard and management platform.
+      <br><br>
+      <a href="https://dashboard.cappafe.com">Visit Website ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://namines-sigma.vercel.app">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://namines-sigma.vercel.app" width="100%" alt="Namines Preview">
+      </a>
+      <h3>Namines</h3>
+      AI-powered database project.
+      <br><br>
+      <a href="https://namines-sigma.vercel.app">Visit Website ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.cappafe.com">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.cappafe.com" width="100%" alt="Cappafe Website Preview">
+      </a>
+      <h3>Cappafe</h3>
+      Automotive accessories e-commerce platform.
+      <br><br>
+      <a href="https://www.cappafe.com">Visit Website ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.uyka.com.tr">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.uyka.com.tr" width="100%" alt="UYKA Website Preview">
+      </a>
+      <h3>UYKA</h3>
+      Corporate website and digital experience.
+      <br><br>
+      <a href="https://www.uyka.com.tr">Visit Website ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mrclevha.com">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://mrclevha.com" width="100%" alt="MRC Levha Website Preview">
+      </a>
+      <h3>MRC Levha</h3>
+      Industrial website and digital presence.
+      <br><br>
+      <a href="https://mrclevha.com">Visit Website ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.admplastik.com.tr">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.admplastik.com.tr" width="100%" alt="ADM Plastik Website Preview">
+      </a>
+      <h3>ADM Plastik</h3>
+      Corporate website for the plastics industry.
+      <br><br>
+      <a href="https://www.admplastik.com.tr">Visit Website ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://inthermform.com">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://inthermform.com" width="100%" alt="Inthermform Website Preview">
+      </a>
+      <h3>Inthermform</h3>
+      Industrial website and brand experience.
+      <br><br>
+      <a href="https://inthermform.com">Visit Website ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://enesimo16.github.io/Enes-Yel-Portfolio/">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://enesimo16.github.io/Enes-Yel-Portfolio/" width="100%" alt="Enes Yel Portfolio Preview">
+      </a>
+      <h3>Personal Portfolio</h3>
+      Personal website showcasing my work and projects.
+      <br><br>
+      <a href="https://enesimo16.github.io/Enes-Yel-Portfolio/">Visit Portfolio ↗</a>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://enesimo16.github.io/Vanilla-JS-SPA-Portfolio/" target="_blank">
-    <img src="https://api.microlink.io/?url=https://enesimo16.github.io/Vanilla-JS-SPA-Portfolio/&screenshot=true&meta=false&embed=screenshot.url"
-         width="900" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://enesimo16.github.io/Vanilla-JS-SPA-Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Visit-Portfolio-000?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</p>
-
-<br>
-
-## Connect With Me
-
-<br>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/enes-yel-44a1ab297" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00F7FF" />
-</a>
-
-<a href="https://instagram.com/0enesy" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=00F7FF" />
-</a>
-
-<a href="KAGGLE_LINK_HERE" target="_blank">
-  <img src="https://img.shields.io/badge/Kaggle-0A0A0A?style=for-the-badge&logo=kaggle&logoColor=00F7FF" />
-</a>
-
-<a href="HUGGINGFACE_LINK_HERE" target="_blank">
-  <img src="https://img.shields.io/badge/HuggingFace-0A0A0A?style=for-the-badge&logo=huggingface&logoColor=00F7FF" />
-</a>
-
-<a href="MEDIUM_LINK_HERE" target="_blank">
-  <img src="https://img.shields.io/badge/Medium-0A0A0A?style=for-the-badge&logo=medium&logoColor=00F7FF" />
-</a>
-
-</div>
-
-<br>
+---
 
 ## Competencies
 
-<br><br>
+<p align="center">
+  <b>Languages & Backend</b>
+</p>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon"width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="50" height="50" />
- <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50" height="50" />
-</div>
+<p align="center">
+  <img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="50" height="50" alt="C#">
+  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" height="50" alt="Python">
+  <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="50" height="50" alt="TypeScript">
+  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" height="50" alt="JavaScript">
+  <img src="https://techstack-generator.vercel.app/nodejs-icon.svg" width="50" height="50" alt="Node.js">
+  <img src="https://techstack-generator.vercel.app/expressjs-icon.svg" width="50" height="50" alt="Express.js">
+</p>
 
-<br>
+<p align="center">
+  <b>Frontend & Mobile</b>
+</p>
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/prettier-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="icon" width="50" height="50" />
-</div>
+<p align="center">
+  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50" alt="React">
+  <img src="https://techstack-generator.vercel.app/nextjs-icon.svg" width="50" height="50" alt="Next.js">
+  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50" alt="React Native">
+  <img src="https://cdn.simpleicons.org/expo/000020" width="50" height="50" alt="Expo">
+</p>
 
-<br><br>
+<p align="center">
+  <b>Databases & AI</b>
+</p>
 
-<br>
+<p align="center">
+  <img src="https://techstack-generator.vercel.app/postgresql-icon.svg" width="50" height="50" alt="PostgreSQL">
+  <img src="https://cdn.simpleicons.org/oracle/F80000" width="50" height="50" alt="Oracle">
+  <img src="https://cdn.simpleicons.org/qdrant/DC244C" width="50" height="50" alt="Qdrant">
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="50" height="50" alt="pgvector">
+</p>
+
+<p align="center">
+  <b>Infrastructure & Tools</b>
+</p>
+
+<p align="center">
+  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50" height="50" alt="Docker">
+  <img src="https://techstack-generator.vercel.app/github-icon.svg" width="50" height="50" alt="GitHub">
+  <img src="https://cdn.simpleicons.org/linux/FCC624" width="50" height="50" alt="Linux">
+  <img src="https://cdn.simpleicons.org/plesk/52BBE6" width="50" height="50" alt="Plesk">
+</p>
+
+---
+
+<p align="center">
+  <i>Building digital products, intelligent systems, and useful experiences.</i>
+</p>
+
+<p align="center">
+  <a href="https://enesimo16.github.io/Enes-Yel-Portfolio/">Portfolio</a>
+  ·
+  <a href="https://github.com/enesimo16">GitHub</a>
+</p>
 
 ## GitHub Analytics
 
 <div align="center">
 
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=enesimo16&theme=aura_dark" />
+  
 
   <br><br>
 
