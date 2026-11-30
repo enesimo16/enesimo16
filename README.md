@@ -69,7 +69,7 @@ public class EnesDevStack : IBackendSpecialist
       <h3>Cappafe Dashboard</h3>
       Business dashboard and management platform.
       <br><br>
-      <a href="https://dashboard.cappafe.com">Visit Website ↗</a>
+      <a href="https://dashboard.cappafe.com/vitrin?k=0goLpOtFGHxdBgJ_DzlUMZp0cBb9hKCwiBArnZ9MHGQ">Visit Website ↗</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://namines-sigma.vercel.app">
