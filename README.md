@@ -66,7 +66,7 @@ public class EnesDevStack : IBackendSpecialist
       <a href="https://dashboard.cappafe.com">
         <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://dashboard.cappafe.com" width="100%" alt="Cappafe Dashboard Preview">
       </a>
-      <h3>Cappafe Dashboard</h3>
+      <h3>Cappafe ERP</h3>
       Business dashboard and management platform.
       <br><br>
       <a href="https://dashboard.cappafe.com/vitrin?k=0goLpOtFGHxdBgJ_DzlUMZp0cBb9hKCwiBArnZ9MHGQ">Visit Website ↗</a>
