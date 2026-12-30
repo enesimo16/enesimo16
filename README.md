@@ -2,7 +2,7 @@
 
 Software developer from Türkiye. I build ERP, e-commerce and AI-assisted products, from the database to the interface.
 
-[LinkedIn](https://www.linkedin.com/in/enes-yel-44a1ab297/) · [YEL LLC](https://github.com/Yel-LLC) · [Portfolio](https://enesimo16.github.io/Enes-Yel-Portfolio/)
+[LinkedIn](https://www.linkedin.com/in/enes-yel-44a1ab297/) · [YEL LLC](https://github.com/Yel-LLC)
 
 ```csharp
 public sealed class EnesYel : ISoftwareDeveloper
@@ -58,20 +58,43 @@ public sealed class EnesYel : ISoftwareDeveloper
 <summary><b>Websites I built</b> (click to open)</summary>
 <br>
 
-| Site | About |
-| --- | --- |
-| [Cappafe](https://www.cappafe.com) | Automotive accessories |
-| [UYKA](https://www.uyka.com.tr) | Olive oil brand |
-| [MRC Levha](https://mrclevha.com) | Industrial company |
-| [ADM Plastik](https://www.admplastik.com.tr) | Plastics manufacturer |
-| [Inthermform](https://inthermform.com) | Automotive accessories |
+<table width="100%">
+  <tr>
+    <th width="1000" align="center">Site</th>
+    <th width="1000" align="center">About</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.cappafe.com">Cappafe</a></td>
+    <td align="center">Automotive accessories</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.uyka.com.tr">UYKA</a></td>
+    <td align="center">Olive oil brand</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://mrclevha.com">MRC Levha</a></td>
+    <td align="center">Industrial company</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.admplastik.com.tr">ADM Plastik</a></td>
+    <td align="center">Plastics manufacturer</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://inthermform.com">Inthermform</a></td>
+    <td align="center">Automotive accessories</td>
+  </tr>
+</table>
 
 </details>
 
-## Stack
+<h2 align="center">Stack</h2>
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,nodejs,postgres,python,docker,linux" alt="C#, .NET, TypeScript, React, Next.js, Node.js, PostgreSQL, Python, Docker, Linux">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,nextjs,nodejs,postgres,python,docker,linux" alt="C#, .NET, TypeScript, React, Next.js, Node.js, PostgreSQL, Python, Docker, Linux">
+</p>
 
-## Activity
+<h2 align="center">Activity</h2>
 
-<img src="https://streak-stats.demolab.com/?user=enesimo16&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak">
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=enesimo16&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak">
+</p>
