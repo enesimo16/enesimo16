@@ -54,37 +54,62 @@ public class EnesDevStack : IBackendSpecialist
 ```
 
 
-## Featured Projects
+## Products
 
 <p align="center">
-  Selected projects, platforms, and digital products I've worked on.
+  Products I design and build from scratch. Source code is private.
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://dashboard.cappafe.com">
-        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://dashboard.cappafe.com" width="100%" alt="Cappafe Dashboard Preview">
+      <a href="https://dashboard.cappafe.com/vitrin?k=0goLpOtFGHxdBgJ_DzlUMZp0cBb9hKCwiBArnZ9MHGQ">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://dashboard.cappafe.com" width="100%" alt="Cappafe iERP Preview">
       </a>
-      <h3>Cappafe ERP</h3>
-      Business dashboard and management platform.
+      <h3>Cappafe iERP</h3>
+      Multi-company ERP that brings sales, warehouse, production, finance and advertising into one panel. 25 independent modules, used daily by a real company.<br><br><code>C#</code> <code>ASP.NET Core</code> <code>Next.js</code> <code>PostgreSQL</code>
       <br><br>
-      <a href="https://dashboard.cappafe.com/vitrin?k=0goLpOtFGHxdBgJ_DzlUMZp0cBb9hKCwiBArnZ9MHGQ">Visit Website ↗</a>
+      <a href="https://dashboard.cappafe.com/vitrin?k=0goLpOtFGHxdBgJ_DzlUMZp0cBb9hKCwiBArnZ9MHGQ">Live Demo ↗</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://namines-sigma.vercel.app">
         <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://namines-sigma.vercel.app" width="100%" alt="Namines Preview">
       </a>
       <h3>Namines</h3>
-      AI-powered database project.
+      Describe your app in plain language and get a working database: schema, SQL for 6 engines, EF Core and Prisma output, REST API and encrypted backups.<br><br><code>.NET</code> <code>Next.js</code> <code>PostgreSQL</code> <code>SignalR</code>
       <br><br>
       <a href="https://namines-sigma.vercel.app">Visit Website ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://yelovski.vercel.app">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://yelovski.vercel.app" width="100%" alt="Yelovski Preview">
+      </a>
+      <h3>Yelovski</h3>
+      Decision support platform for Amazon sellers: product and keyword research, real profit after fees and shipping, price and stock tracking. Sign-in required.<br><br><code>C#</code> <code>ASP.NET Core</code> <code>Next.js</code> <code>Amazon SP-API</code>
+      <br><br>
+      <a href="https://yelovski.vercel.app">Visit Website ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bonkie-pdf.vercel.app">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://bonkie-pdf.vercel.app" width="100%" alt="Bonkie PDF Preview">
+      </a>
+      <h3>Bonkie PDF</h3>
+      Privacy-first PDF studio as a Chrome extension and web app. Fill, sign, merge, split, redact and convert PDFs to 13 formats.<br><br><code>TypeScript</code> <code>Node.js</code> <code>PostgreSQL</code>
+      <br><br>
+      <a href="https://bonkie-pdf.vercel.app">Visit Website ↗</a>
+    </td>
+  </tr>
+</table>
+
+## Websites
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://www.cappafe.com">
-        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.cappafe.com" width="100%" alt="Cappafe Website Preview">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.cappafe.com" width="100%" alt="Cappafe Preview">
       </a>
       <h3>Cappafe</h3>
       Automotive accessories e-commerce platform.
@@ -93,7 +118,7 @@ public class EnesDevStack : IBackendSpecialist
     </td>
     <td width="50%" valign="top">
       <a href="https://www.uyka.com.tr">
-        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.uyka.com.tr" width="100%" alt="UYKA Website Preview">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.uyka.com.tr" width="100%" alt="UYKA Preview">
       </a>
       <h3>UYKA</h3>
       Corporate website and digital experience.
@@ -104,7 +129,7 @@ public class EnesDevStack : IBackendSpecialist
   <tr>
     <td width="50%" valign="top">
       <a href="https://mrclevha.com">
-        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://mrclevha.com" width="100%" alt="MRC Levha Website Preview">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://mrclevha.com" width="100%" alt="MRC Levha Preview">
       </a>
       <h3>MRC Levha</h3>
       Industrial website and digital presence.
@@ -113,7 +138,7 @@ public class EnesDevStack : IBackendSpecialist
     </td>
     <td width="50%" valign="top">
       <a href="https://www.admplastik.com.tr">
-        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.admplastik.com.tr" width="100%" alt="ADM Plastik Website Preview">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://www.admplastik.com.tr" width="100%" alt="ADM Plastik Preview">
       </a>
       <h3>ADM Plastik</h3>
       Corporate website for the plastics industry.
@@ -124,7 +149,7 @@ public class EnesDevStack : IBackendSpecialist
   <tr>
     <td width="50%" valign="top">
       <a href="https://inthermform.com">
-        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://inthermform.com" width="100%" alt="Inthermform Website Preview">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://inthermform.com" width="100%" alt="Inthermform Preview">
       </a>
       <h3>Inthermform</h3>
       Industrial website and brand experience.
@@ -133,7 +158,7 @@ public class EnesDevStack : IBackendSpecialist
     </td>
     <td width="50%" valign="top">
       <a href="https://enesimo16.github.io/Enes-Yel-Portfolio/">
-        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://enesimo16.github.io/Enes-Yel-Portfolio/" width="100%" alt="Enes Yel Portfolio Preview">
+        <img src="https://image.thum.io/get/width/600/crop/900/noanimate/https://enesimo16.github.io/Enes-Yel-Portfolio/" width="100%" alt="Personal Portfolio Preview">
       </a>
       <h3>Personal Portfolio</h3>
       Personal website showcasing my work and projects.
