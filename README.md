@@ -74,7 +74,4 @@ public sealed class EnesYel : ISoftwareDeveloper
 
 ## Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=enesimo16&hide_border=true&background=00000000&theme=dark">
-  <img src="https://streak-stats.demolab.com/?user=enesimo16&hide_border=true&background=00000000&theme=default" alt="GitHub contribution streak">
-</picture>
+<img src="https://streak-stats.demolab.com/?user=enesimo16&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak">
